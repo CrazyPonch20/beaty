@@ -1,0 +1,4144 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LUNA Beauty — Студия маникюра и эстетики в Краснодаре</title>
+
+    <meta name="description" content="LUNA Beauty — студия маникюра, ресниц и бровей в Краснодаре. Премиальный уход, эстетика и онлайн-запись. Специальное новогоднее предложение до 31 декабря 2026 года.">
+
+    <meta name="theme-color" content="#111010">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind = {
+            config: {
+                theme: {
+                    extend: {
+                        colors: {
+                            luna: {
+                                black: "#111010",
+                                dark: "#191716",
+                                brown: "#302521",
+                                nude: "#D9C5B5",
+                                beige: "#E9DCD0",
+                                gold: "#C6A77B",
+                                pink: "#D9AFA8",
+                                cream: "#F5EFE9"
+                            }
+                        },
+                        fontFamily: {
+                            sans: ["Manrope", "sans-serif"],
+                            display: ["Playfair Display", "serif"]
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+
+        :root {
+            --black: #111010;
+            --dark: #191716;
+            --dark-soft: #211d1a;
+            --nude: #d9c5b5;
+            --beige: #e9dcd0;
+            --gold: #c6a77b;
+            --pink: #d9afa8;
+            --cream: #f5efe9;
+            --muted: #a9a09a;
+            --border: rgba(233,220,208,.12);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 95px;
+        }
+
+        body {
+            margin: 0;
+            color: var(--cream);
+            background: var(--black);
+            font-family: "Manrope", sans-serif;
+            overflow-x: hidden;
+        }
+
+        body.modal-open {
+            overflow: hidden;
+        }
+
+        ::selection {
+            color: #171210;
+            background: var(--nude);
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        button,
+        input,
+        select,
+        textarea {
+            font: inherit;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        .container-main {
+            width: min(1190px, calc(100% - 48px));
+            margin-inline: auto;
+        }
+
+        .font-editorial {
+            font-family: "Playfair Display", serif;
+        }
+
+        .nude-text {
+            color: var(--nude);
+        }
+
+        .gold-text {
+            color: var(--gold);
+        }
+
+        .gradient-text {
+            color: transparent;
+            background: linear-gradient(110deg, #f1dfd1, #c6a77b 55%, #e3c6b5);
+            background-clip: text;
+            -webkit-background-clip: text;
+        }
+
+        /* ================= BUTTONS ================= */
+
+        .luna-button {
+            display: inline-flex;
+            min-height: 53px;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 15px 25px;
+            border: 1px solid var(--nude);
+            border-radius: 2px;
+            background: var(--nude);
+            color: #191411;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: .13em;
+            text-transform: uppercase;
+            transition: .3s ease;
+        }
+
+        .luna-button:hover {
+            border-color: #efdbca;
+            background: #efdbca;
+            transform: translateY(-2px);
+            box-shadow: 0 12px 30px rgba(217,197,181,.15);
+        }
+
+        .luna-button svg {
+            flex-shrink: 0;
+            transition: transform .3s ease;
+        }
+
+        .luna-button:hover svg {
+            transform: translateX(4px);
+        }
+
+        .luna-outline {
+            display: inline-flex;
+            min-height: 53px;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px 24px;
+            border: 1px solid rgba(233,220,208,.34);
+            border-radius: 2px;
+            color: var(--cream);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+            transition: .3s ease;
+        }
+
+        .luna-outline:hover {
+            border-color: var(--gold);
+            color: var(--gold);
+        }
+
+        .section-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--gold);
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: .23em;
+            text-transform: uppercase;
+        }
+
+        .section-label::before {
+            content: "";
+            width: 27px;
+            height: 1px;
+            background: var(--gold);
+        }
+
+        .section-heading {
+            margin-top: 19px;
+            font-family: "Playfair Display", serif;
+            font-size: clamp(38px, 5vw, 58px);
+            font-weight: 500;
+            line-height: 1.12;
+            letter-spacing: -.025em;
+        }
+
+        .section-text {
+            margin-top: 18px;
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 2;
+        }
+
+        /* ================= HEADER ================= */
+
+        .site-header {
+            position: fixed;
+            z-index: 100;
+            top: 0;
+            right: 0;
+            left: 0;
+            border-bottom: 1px solid rgba(233,220,208,.08);
+            background: rgba(17,16,16,.91);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .brand-monogram {
+            display: grid;
+            width: 45px;
+            height: 45px;
+            place-items: center;
+            border: 1px solid rgba(198,167,123,.7);
+            color: var(--nude);
+            font-family: "Playfair Display", serif;
+            font-size: 20px;
+            font-style: italic;
+        }
+
+        .brand-name {
+            font-family: "Playfair Display", serif;
+            font-size: 19px;
+            letter-spacing: .17em;
+            color: white;
+        }
+
+        .brand-subtitle {
+            margin-top: 3px;
+            color: #9c9189;
+            font-size: 8px;
+            font-weight: 700;
+            letter-spacing: .22em;
+        }
+
+        .nav-link {
+            color: #b7aca4;
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+            transition: color .2s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--nude);
+        }
+
+        .mobile-navigation {
+            display: none;
+        }
+
+        .mobile-navigation.active {
+            display: flex;
+        }
+
+        /* ================= HERO ================= */
+
+        .hero {
+            position: relative;
+            min-height: 790px;
+            display: flex;
+            align-items: center;
+            padding-top: 130px;
+            padding-bottom: 90px;
+            overflow: hidden;
+            background:
+                radial-gradient(ellipse at 75% 40%, rgba(198,167,123,.09), transparent 38%),
+                linear-gradient(115deg, #111010, #1d1917);
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background-image:
+                linear-gradient(rgba(255,255,255,.018) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,.018) 1px, transparent 1px);
+            background-size: 65px 65px;
+            mask-image: linear-gradient(to bottom, black, transparent 90%);
+        }
+
+        .hero-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 11px;
+            padding: 10px 13px;
+            border: 1px solid rgba(217,197,181,.2);
+            background: rgba(217,197,181,.04);
+            color: var(--nude);
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: .2em;
+            text-transform: uppercase;
+        }
+
+        .hero-eyebrow::before {
+            content: "";
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--gold);
+            box-shadow: 0 0 12px var(--gold);
+        }
+
+        .hero-title {
+            max-width: 650px;
+            margin-top: 29px;
+            font-family: "Playfair Display", serif;
+            font-size: clamp(47px, 6vw, 75px);
+            font-weight: 500;
+            line-height: 1.08;
+            letter-spacing: -.035em;
+        }
+
+        .hero-description {
+            max-width: 480px;
+            margin-top: 24px;
+            color: #b6aaa1;
+            font-size: 13px;
+            line-height: 2;
+        }
+
+        .hero-photo-wrap {
+            position: relative;
+            max-width: 475px;
+            margin-inline: auto;
+        }
+
+        .hero-photo {
+            position: relative;
+            height: 530px;
+            overflow: hidden;
+            border: 1px solid rgba(198,167,123,.3);
+            background:
+                linear-gradient(180deg, rgba(0,0,0,.03), rgba(0,0,0,.38)),
+                linear-gradient(135deg, #947d70, #302421);
+        }
+
+        .hero-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            filter: brightness(.81) saturate(.77);
+            transition: transform .8s ease;
+        }
+
+        .hero-photo-wrap:hover .hero-photo img {
+            transform: scale(1.035);
+        }
+
+        .hero-frame {
+            position: absolute;
+            z-index: -1;
+            top: 19px;
+            right: -17px;
+            bottom: -17px;
+            left: 17px;
+            border: 1px solid rgba(198,167,123,.35);
+        }
+
+        .hero-photo-caption {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            padding: 35px 22px 22px;
+            background: linear-gradient(transparent, rgba(0,0,0,.74));
+        }
+
+        .hero-floating {
+            position: absolute;
+            z-index: 5;
+            left: -48px;
+            bottom: 65px;
+            padding: 17px 20px;
+            border: 1px solid rgba(198,167,123,.28);
+            background: rgba(25,23,21,.94);
+            box-shadow: 0 18px 45px rgba(0,0,0,.35);
+            backdrop-filter: blur(12px);
+        }
+
+        .hero-floating-number {
+            color: var(--gold);
+            font-family: "Playfair Display", serif;
+            font-size: 27px;
+        }
+
+        .hero-floating-text {
+            margin-top: 3px;
+            color: #b5aaa1;
+            font-size: 8px;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+        }
+
+        .hero-bottom-label {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 25px;
+            color: #92877e;
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: .18em;
+            text-transform: uppercase;
+        }
+
+        .hero-bottom-label::before {
+            content: "";
+            width: 25px;
+            height: 1px;
+            background: var(--gold);
+        }
+
+        /* ================= FEATURES ================= */
+
+        .features {
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            background: #171514;
+        }
+
+        .feature-item {
+            min-height: 113px;
+            padding: 26px 19px;
+            border-right: 1px solid var(--border);
+        }
+
+        .feature-item:last-child {
+            border-right: 0;
+        }
+
+        .feature-icon {
+            color: var(--gold);
+            font-family: "Playfair Display", serif;
+            font-size: 24px;
+        }
+
+        /* ================= ABOUT ================= */
+
+        .about-photo {
+            position: relative;
+            min-height: 465px;
+            overflow: hidden;
+            background: #37302c;
+        }
+
+        .about-photo img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(.74) saturate(.72);
+        }
+
+        .about-photo::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(0deg, rgba(0,0,0,.53), transparent 55%);
+        }
+
+        .about-photo-caption {
+            position: absolute;
+            z-index: 2;
+            right: 25px;
+            bottom: 25px;
+            left: 25px;
+        }
+
+        .about-stat {
+            padding: 20px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        /* ================= PROMO ================= */
+
+        .promo {
+            position: relative;
+            overflow: hidden;
+            padding: 54px;
+            border: 1px solid rgba(198,167,123,.35);
+            background:
+                radial-gradient(circle at 87% 45%, rgba(198,167,123,.15), transparent 35%),
+                linear-gradient(115deg, #2b211d, #191514 70%);
+        }
+
+        .promo::after {
+            content: "L";
+            position: absolute;
+            top: -105px;
+            right: 30px;
+            color: rgba(198,167,123,.065);
+            font-family: "Playfair Display", serif;
+            font-size: 360px;
+            font-style: italic;
+            pointer-events: none;
+        }
+
+        .promo-label {
+            display: inline-flex;
+            padding: 8px 11px;
+            border: 1px solid rgba(198,167,123,.5);
+            color: #e0c49c;
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: .17em;
+        }
+
+        .countdown-box {
+            display: flex;
+            gap: 10px;
+        }
+
+        .countdown-cell {
+            min-width: 57px;
+            padding: 12px 8px;
+            border: 1px solid rgba(198,167,123,.27);
+            background: rgba(0,0,0,.16);
+            text-align: center;
+        }
+
+        .countdown-number {
+            color: #e3c69d;
+            font-family: "Playfair Display", serif;
+            font-size: 25px;
+        }
+
+        .countdown-label {
+            margin-top: 3px;
+            color: #a99a8d;
+            font-size: 8px;
+            letter-spacing: .1em;
+            text-transform: uppercase;
+        }
+
+        /* ================= PRICING ================= */
+
+        .price-section {
+            background: #e9dfd6;
+            color: #211916;
+        }
+
+        .price-section .section-label {
+            color: #957653;
+        }
+
+        .price-section .section-label::before {
+            background: #957653;
+        }
+
+        .price-section .section-heading {
+            color: #251d19;
+        }
+
+        .price-section .section-text {
+            color: #786c64;
+        }
+
+        .price-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+        }
+
+        .price-tab {
+            min-height: 48px;
+            padding: 13px 22px;
+            border: 1px solid rgba(39,29,25,.22);
+            background: transparent;
+            color: #6d5f55;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+            transition: .25s ease;
+        }
+
+        .price-tab:hover {
+            border-color: #907358;
+            color: #392b24;
+        }
+
+        .price-tab.active {
+            border-color: #211916;
+            background: #211916;
+            color: #f1e4d8;
+        }
+
+        .price-list {
+            background: #f5eee7;
+            border: 1px solid rgba(39,29,25,.1);
+        }
+
+        .price-row {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 18px;
+            align-items: center;
+            padding: 23px 26px;
+            border-bottom: 1px solid rgba(39,29,25,.1);
+            transition: background .2s ease;
+        }
+
+        .price-row:last-child {
+            border-bottom: 0;
+        }
+
+        .price-row:hover {
+            background: #fffaf5;
+        }
+
+        .price-name {
+            color: #2c211c;
+            font-size: 13px;
+            font-weight: 800;
+        }
+
+        .price-description {
+            margin-top: 7px;
+            color: #877970;
+            font-size: 10px;
+            line-height: 1.8;
+        }
+
+        .price-duration {
+            margin-top: 5px;
+            color: #a09186;
+            font-size: 9px;
+        }
+
+        .price-value {
+            color: #46342a;
+            font-family: "Playfair Display", serif;
+            font-size: 23px;
+            white-space: nowrap;
+        }
+
+        .price-book {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            margin-top: 9px;
+            padding: 7px 10px;
+            border: 1px solid rgba(39,29,25,.22);
+            color: #5e4b40;
+            font-size: 8px;
+            font-weight: 800;
+            letter-spacing: .1em;
+            text-transform: uppercase;
+            transition: .2s ease;
+        }
+
+        .price-book:hover {
+            border-color: #211916;
+            background: #211916;
+            color: #fff;
+        }
+
+        /* ================= GALLERY ================= */
+
+        .gallery-item {
+            position: relative;
+            min-height: 280px;
+            overflow: hidden;
+            background: #302622;
+        }
+
+        .gallery-item img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(.77) saturate(.7);
+            transition: transform .7s ease, filter .5s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.055);
+            filter: brightness(.92) saturate(.88);
+        }
+
+        .gallery-item::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background: linear-gradient(0deg, rgba(0,0,0,.53), transparent 55%);
+        }
+
+        .gallery-caption {
+            position: absolute;
+            z-index: 2;
+            right: 20px;
+            bottom: 19px;
+            left: 20px;
+        }
+
+        /* ================= REVIEWS ================= */
+
+        .review-card {
+            height: 100%;
+            padding: 29px;
+            border: 1px solid rgba(233,220,208,.11);
+            background: #1b1816;
+            transition: .3s ease;
+        }
+
+        .review-card:hover {
+            border-color: rgba(198,167,123,.48);
+            transform: translateY(-4px);
+        }
+
+        .review-stars {
+            color: var(--gold);
+            font-size: 12px;
+            letter-spacing: 3px;
+        }
+
+        .review-quote {
+            margin-top: 24px;
+            color: #e5d8ce;
+            font-family: "Playfair Display", serif;
+            font-size: 20px;
+            line-height: 1.5;
+        }
+
+        .review-text {
+            margin-top: 16px;
+            color: #a99e95;
+            font-size: 11px;
+            line-height: 2;
+        }
+
+        .review-author {
+            margin-top: 25px;
+            padding-top: 17px;
+            border-top: 1px solid var(--border);
+        }
+
+        /* ================= CONTACTS ================= */
+
+        .contact-section {
+            position: relative;
+            overflow: hidden;
+            background:
+                radial-gradient(ellipse at 50% 30%, rgba(198,167,123,.13), transparent 48%),
+                #1a1715;
+        }
+
+        .contact-card {
+            padding: 28px;
+            border: 1px solid rgba(233,220,208,.13);
+            background: rgba(255,255,255,.025);
+        }
+
+        .contact-icon {
+            display: grid;
+            width: 42px;
+            height: 42px;
+            place-items: center;
+            border: 1px solid rgba(198,167,123,.4);
+            color: var(--gold);
+        }
+
+        /* ================= FOOTER ================= */
+
+        .footer-link {
+            color: #aaa097;
+            font-size: 10px;
+            transition: color .2s ease;
+        }
+
+        .footer-link:hover {
+            color: var(--nude);
+        }
+
+        /* ================= MODAL ================= */
+
+        .modal {
+            position: fixed;
+            z-index: 300;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 18px;
+            background: rgba(0,0,0,.79);
+            backdrop-filter: blur(9px);
+            -webkit-backdrop-filter: blur(9px);
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity .25s ease, visibility .25s ease;
+        }
+
+        .modal.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal-content {
+            position: relative;
+            width: 100%;
+            max-width: 495px;
+            max-height: 92vh;
+            overflow-y: auto;
+            padding: 39px;
+            border: 1px solid rgba(198,167,123,.38);
+            background:
+                radial-gradient(ellipse at 100% 0%, rgba(198,167,123,.09), transparent 35%),
+                #1b1816;
+            transform: translateY(20px) scale(.99);
+            transition: transform .25s ease;
+        }
+
+        .modal.active .modal-content {
+            transform: translateY(0) scale(1);
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            display: grid;
+            width: 36px;
+            height: 36px;
+            place-items: center;
+            border: 1px solid rgba(233,220,208,.17);
+            color: #e3d6ca;
+            font-size: 22px;
+            transition: .2s ease;
+        }
+
+        .modal-close:hover {
+            border-color: var(--gold);
+            color: var(--gold);
+        }
+
+        .modal-label {
+            display: block;
+            margin-bottom: 9px;
+            color: var(--gold);
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: .15em;
+            text-transform: uppercase;
+        }
+
+        .modal-input {
+            width: 100%;
+            min-height: 50px;
+            padding: 12px 14px;
+            border: 1px solid rgba(233,220,208,.15);
+            border-radius: 0;
+            outline: none;
+            background: #131211;
+            color: #f5efe9;
+            font-size: 12px;
+            transition: border-color .2s ease;
+        }
+
+        .modal-input:focus {
+            border-color: var(--gold);
+        }
+
+        .modal-input::placeholder {
+            color: #827870;
+        }
+
+        .modal-input option {
+            background: #191716;
+            color: #fff;
+        }
+
+        .modal-status {
+            display: none;
+            margin-top: 16px;
+            padding: 15px;
+            border: 1px solid rgba(198,167,123,.3);
+            background: rgba(198,167,123,.075);
+            color: #d9c5b5;
+            font-size: 10px;
+            line-height: 1.8;
+        }
+
+        .modal-status.visible {
+            display: block;
+        }
+
+        /* ================= ANIMATIONS ================= */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(23px);
+            transition: opacity .7s ease, transform .7s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ================= RESPONSIVE ================= */
+
+        @media (max-width: 1024px) {
+
+            .hero {
+                min-height: auto;
+                padding-top: 145px;
+                padding-bottom: 80px;
+            }
+
+            .hero-photo {
+                height: 440px;
+            }
+
+            .hero-floating {
+                left: -15px;
+            }
+
+        }
+
+        @media (max-width: 640px) {
+
+            .container-main {
+                width: calc(100% - 34px);
+            }
+
+            .hero {
+                padding-top: 120px;
+                padding-bottom: 55px;
+            }
+
+            .hero-title {
+                font-size: clamp(45px, 12vw, 62px);
+            }
+
+            .hero-description {
+                font-size: 12px;
+            }
+
+            .hero-photo {
+                height: 390px;
+            }
+
+            .hero-floating {
+                bottom: 30px;
+                left: -5px;
+                padding: 13px 15px;
+            }
+
+            .hero-frame {
+                right: -9px;
+                bottom: -9px;
+                left: 9px;
+            }
+
+            .section-heading {
+                font-size: 40px;
+            }
+
+            .feature-item {
+                min-height: 98px;
+                padding: 17px 12px;
+            }
+
+            .promo {
+                padding: 29px 22px;
+            }
+
+            .promo::after {
+                right: -55px;
+                font-size: 240px;
+            }
+
+            .countdown-cell {
+                min-width: 48px;
+                padding: 10px 5px;
+            }
+
+            .countdown-number {
+                font-size: 21px;
+            }
+
+            .price-row {
+                grid-template-columns: 1fr auto;
+                gap: 10px;
+                padding: 18px 15px;
+            }
+
+            .price-name {
+                font-size: 11px;
+            }
+
+            .price-value {
+                font-size: 18px;
+            }
+
+            .price-book {
+                font-size: 7px;
+            }
+
+            .price-tab {
+                flex: 1;
+                min-width: 100px;
+                padding: 12px 10px;
+                font-size: 9px;
+            }
+
+            .gallery-item {
+                min-height: 245px;
+            }
+
+            .modal-content {
+                padding: 32px 22px;
+            }
+
+            .contact-card {
+                padding: 20px;
+            }
+
+            .luna-button,
+            .luna-outline {
+                width: 100%;
+                padding: 15px 17px;
+            }
+
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: .01ms !important;
+                transition-duration: .01ms !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- ==========================================
+         HEADER
+    =========================================== -->
+
+    <header class="site-header">
+
+        <div class="container-main">
+
+            <div class="flex h-[79px] items-center justify-between">
+
+                <a href="#home" class="brand-logo">
+
+                    <div class="brand-monogram">
+                        L
+                    </div>
+
+                    <div>
+
+                        <div class="brand-name">
+                            LUNA
+                            <span class="text-[#c6a77b]">BEAUTY</span>
+                        </div>
+
+                        <div class="brand-subtitle">
+                            STUDIO OF AESTHETICS
+                        </div>
+
+                    </div>
+
+                </a>
+
+
+                <nav class="hidden items-center gap-8 xl:flex">
+
+                    <a href="#about" class="nav-link">
+                        О студии
+                    </a>
+
+                    <a href="#services" class="nav-link">
+                        Услуги и цены
+                    </a>
+
+                    <a href="#gallery" class="nav-link">
+                        Атмосфера
+                    </a>
+
+                    <a href="#reviews" class="nav-link">
+                        Отзывы
+                    </a>
+
+                    <a href="#contacts" class="nav-link">
+                        Контакты
+                    </a>
+
+                </nav>
+
+
+                <div class="hidden items-center gap-4 sm:flex">
+
+                    <span class="text-[9px] font-bold tracking-widest text-[#a99c91]">
+                        КРАСНОДАР
+                    </span>
+
+                    <button
+                        type="button"
+                        data-open-booking
+                        class="luna-button !min-h-[43px] !px-4 !py-2">
+
+                        Онлайн-запись
+
+                    </button>
+
+                </div>
+
+
+                <button
+                    id="mobileMenuButton"
+                    type="button"
+                    class="grid h-10 w-10 place-items-center border border-white/15 text-white xl:hidden"
+                    aria-label="Открыть меню"
+                    aria-expanded="false">
+
+                    <svg id="menuIcon"
+                         width="21"
+                         height="21"
+                         viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.7">
+
+                        <path d="M3 7h18M3 12h18M3 17h18"></path>
+
+                    </svg>
+
+
+                    <svg id="closeMenuIcon"
+                         class="hidden"
+                         width="21"
+                         height="21"
+                         viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.7">
+
+                        <path d="m18 6-12 12M6 6l12 12"></path>
+
+                    </svg>
+
+                </button>
+
+            </div>
+
+
+            <nav id="mobileNavigation"
+                 class="mobile-navigation flex-col gap-1 border-t border-white/10 py-4 xl:hidden">
+
+                <a href="#about" class="py-3 text-[10px] font-bold tracking-widest text-zinc-300">
+                    О СТУДИИ
+                </a>
+
+                <a href="#services" class="py-3 text-[10px] font-bold tracking-widest text-zinc-300">
+                    УСЛУГИ И ЦЕНЫ
+                </a>
+
+                <a href="#gallery" class="py-3 text-[10px] font-bold tracking-widest text-zinc-300">
+                    АТМОСФЕРА
+                </a>
+
+                <a href="#reviews" class="py-3 text-[10px] font-bold tracking-widest text-zinc-300">
+                    ОТЗЫВЫ
+                </a>
+
+                <a href="#contacts" class="py-3 text-[10px] font-bold tracking-widest text-zinc-300">
+                    КОНТАКТЫ
+                </a>
+
+                <button
+                    type="button"
+                    data-open-booking
+                    class="luna-button mt-3 w-full">
+
+                    Онлайн-запись
+
+                </button>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+
+    <main>
+
+
+        <!-- ==========================================
+             HERO
+        =========================================== -->
+
+        <section id="home" class="hero">
+
+            <div class="container-main relative z-10">
+
+                <div class="grid items-center gap-14 lg:grid-cols-[1.05fr_.95fr]">
+
+
+                    <div class="reveal">
+
+                        <div class="hero-eyebrow">
+                            BEAUTY & AESTHETICS / KRASNODAR
+                        </div>
+
+
+                        <h1 class="hero-title">
+
+                            Твоя красота.
+                            <span class="gradient-text italic">
+                                Твоя эстетика.
+                            </span>
+
+                        </h1>
+
+
+                        <p class="hero-description">
+
+                            LUNA Beauty — пространство, где внимание к деталям
+                            превращается в искусство. Маникюр, ресницы и брови
+                            в атмосфере комфорта, эстетики и заботы о себе.
+
+                        </p>
+
+
+                        <div class="mt-9 flex flex-col gap-4 sm:flex-row">
+
+                            <button
+                                type="button"
+                                data-open-booking
+                                class="luna-button">
+
+                                Записаться онлайн
+
+                                <svg width="17"
+                                     height="17"
+                                     viewBox="0 0 24 24"
+                                     fill="none"
+                                     stroke="currentColor"
+                                     stroke-width="1.8">
+
+                                    <path d="M5 12h14M12 5l7 7-7 7"></path>
+
+                                </svg>
+
+                            </button>
+
+
+                            <a href="#services" class="luna-outline">
+
+                                Смотреть прайс
+
+                            </a>
+
+                        </div>
+
+
+                        <div class="hero-bottom-label">
+                            МЕСТО, ГДЕ ТЫ — ГЛАВНАЯ
+                        </div>
+
+
+                        <div class="mt-10 flex flex-wrap gap-x-9 gap-y-5 border-t border-white/10 pt-7">
+
+                            <div>
+
+                                <div class="font-editorial text-2xl text-[#d9c5b5]">
+                                    NAILS
+                                </div>
+
+                                <div class="mt-1 text-[9px] tracking-wider text-zinc-500">
+                                    МАНИКЮР
+                                </div>
+
+                            </div>
+
+
+                            <div>
+
+                                <div class="font-editorial text-2xl text-[#d9c5b5]">
+                                    LASHES
+                                </div>
+
+                                <div class="mt-1 text-[9px] tracking-wider text-zinc-500">
+                                    РЕСНИЦЫ
+                                </div>
+
+                            </div>
+
+
+                            <div>
+
+                                <div class="font-editorial text-2xl text-[#d9c5b5]">
+                                    BROWS
+                                </div>
+
+                                <div class="mt-1 text-[9px] tracking-wider text-zinc-500">
+                                    БРОВИ
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- HERO IMAGE -->
+
+                    <div class="hero-photo-wrap reveal">
+
+                        <div class="hero-frame"></div>
+
+                        <div class="hero-photo">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1100&q=85"
+                                alt="Эстетичный маникюр в нюдовой гамме"
+                                fetchpriority="high">
+
+                            <div class="hero-photo-caption">
+
+                                <div>
+
+                                    <div class="text-[9px] font-bold tracking-[.2em] text-[#e2c29a]">
+                                        LUNA BEAUTY
+                                    </div>
+
+                                    <div class="mt-2 font-editorial text-3xl italic text-white">
+                                        Beauty is a ritual.
+                                    </div>
+
+                                </div>
+
+                                <div class="text-[9px] tracking-widest text-white/70">
+                                    01 / 03
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="hero-floating">
+
+                            <div class="hero-floating-number">
+                                LUNA
+                            </div>
+
+                            <div class="hero-floating-text">
+                                YOUR BEAUTY SPACE
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==========================================
+             FEATURES
+        =========================================== -->
+
+        <section class="features">
+
+            <div class="container-main">
+
+                <div class="grid grid-cols-2 md:grid-cols-4">
+
+
+                    <div class="feature-item">
+
+                        <div class="feature-icon">
+                            01
+                        </div>
+
+                        <div class="mt-2 text-[10px] font-bold tracking-wider text-white">
+                            ЭСТЕТИКА
+                        </div>
+
+                        <div class="mt-1 text-[9px] leading-5 text-zinc-500">
+                            Внимание к каждой детали
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-item">
+
+                        <div class="feature-icon">
+                            02
+                        </div>
+
+                        <div class="mt-2 text-[10px] font-bold tracking-wider text-white">
+                            КАЧЕСТВО
+                        </div>
+
+                        <div class="mt-1 text-[9px] leading-5 text-zinc-500">
+                            Аккуратность и точность
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-item">
+
+                        <div class="feature-icon">
+                            03
+                        </div>
+
+                        <div class="mt-2 text-[10px] font-bold tracking-wider text-white">
+                            КОМФОРТ
+                        </div>
+
+                        <div class="mt-1 text-[9px] leading-5 text-zinc-500">
+                            Время для себя
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature-item">
+
+                        <div class="feature-icon">
+                            04
+                        </div>
+
+                        <div class="mt-2 text-[10px] font-bold tracking-wider text-white">
+                            ЗАБОТА
+                        </div>
+
+                        <div class="mt-1 text-[9px] leading-5 text-zinc-500">
+                            Индивидуальный подход
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==========================================
+             ABOUT
+        =========================================== -->
+
+        <section id="about" class="py-24">
+
+            <div class="container-main">
+
+                <div class="grid items-center gap-14 lg:grid-cols-2">
+
+
+                    <div class="about-photo reveal">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1000&q=85"
+                            alt="Эстетика и бьюти-образ">
+
+                        <div class="about-photo-caption">
+
+                            <div class="text-[9px] font-bold tracking-[.2em] text-[#e0c49c]">
+                                THE ART OF BEAUTY
+                            </div>
+
+                            <div class="mt-2 font-editorial text-3xl italic text-white">
+                                Feel beautiful.
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="reveal">
+
+                        <div class="section-label">
+                            ФИЛОСОФИЯ LUNA
+                        </div>
+
+
+                        <h2 class="section-heading">
+
+                            Красота начинается
+                            <span class="gradient-text italic">
+                                с внимания к себе
+                            </span>
+
+                        </h2>
+
+
+                        <p class="section-text">
+
+                            Мы верим, что уход за собой — это не просто процедура,
+                            а маленький ритуал, который помогает почувствовать себя
+                            увереннее и красивее.
+
+                        </p>
+
+
+                        <p class="section-text">
+
+                            В LUNA Beauty мы объединили три направления эстетики:
+                            маникюр, ресницы и брови. Здесь можно уделить время себе,
+                            выбрать образ и доверить детали профессиональному подходу.
+
+                        </p>
+
+
+                        <div class="mt-8 grid grid-cols-2 gap-6">
+
+                            <div class="about-stat">
+
+                                <div class="font-editorial text-2xl text-[#c6a77b]">
+                                    NAIL ART
+                                </div>
+
+                                <div class="mt-2 text-[9px] leading-5 text-zinc-500">
+                                    Ухоженные руки и эстетичный маникюр
+                                </div>
+
+                            </div>
+
+
+                            <div class="about-stat">
+
+                                <div class="font-editorial text-2xl text-[#c6a77b]">
+                                    EYE BEAUTY
+                                </div>
+
+                                <div class="mt-2 text-[9px] leading-5 text-zinc-500">
+                                    Выразительный взгляд и гармоничный образ
+                                </div>
+
+                            </div>
+
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            data-open-booking
+                            class="luna-button mt-7">
+
+                            Выбрать процедуру
+
+                            <svg width="16"
+                                 height="16"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.8">
+
+                                <path d="M5 12h14M12 5l7 7-7 7"></path>
+
+                            </svg>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==========================================
+             NEW YEAR PROMOTION
+        =========================================== -->
+
+        <section class="py-12">
+
+            <div class="container-main">
+
+                <div class="promo reveal">
+
+                    <div class="relative z-10 grid items-center gap-10 lg:grid-cols-[1fr_auto]">
+
+
+                        <div>
+
+                            <div class="promo-label">
+                                NEW YEAR SPECIAL
+                            </div>
+
+
+                            <h2 class="mt-6 font-editorial text-4xl leading-tight text-white sm:text-5xl">
+
+                                Успей записаться
+                                <span class="gold-text italic">
+                                    к Новому году
+                                </span>
+
+                            </h2>
+
+
+                            <p class="mt-5 max-w-xl text-xs leading-8 text-[#c1b2a7] sm:text-sm">
+
+                                Подготовься к праздникам и подари себе немного
+                                особенного внимания. Запишись на первый визит
+                                до 31 декабря 2026 года и получи скидку 15%
+                                на выбранную процедуру.
+
+                            </p>
+
+
+                            <div class="mt-6 flex items-center gap-3">
+
+                                <div class="font-editorial text-6xl text-[#e6c9a0]">
+                                    −15%
+                                </div>
+
+                                <div class="max-w-[155px] text-[9px] font-bold uppercase leading-5 tracking-wider text-[#c5b6aa]">
+                                    На первый визит при записи до 31 декабря
+                                </div>
+
+                            </div>
+
+
+                            <div class="mt-7 text-[9px] font-bold tracking-[.14em] text-[#d5b98f]">
+                                ПОСЛЕДНИЙ ДЕНЬ АКЦИИ — 31.12.2026
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="relative z-10">
+
+                            <div class="mb-4 text-[9px] font-bold tracking-[.18em] text-[#b8a99b]">
+                                ДО ОКОНЧАНИЯ АКЦИИ
+                            </div>
+
+
+                            <div id="countdown" class="countdown-box">
+
+                                <div class="countdown-cell">
+
+                                    <div id="countDays" class="countdown-number">
+                                        28
+                                    </div>
+
+                                    <div class="countdown-label">
+                                        Дней
+                                    </div>
+
+                                </div>
+
+
+                                <div class="countdown-cell">
+
+                                    <div id="countHours" class="countdown-number">
+                                        00
+                                    </div>
+
+                                    <div class="countdown-label">
+                                        Часов
+                                    </div>
+
+                                </div>
+
+
+                                <div class="countdown-cell">
+
+                                    <div id="countMinutes" class="countdown-number">
+                                        00
+                                    </div>
+
+                                    <div class="countdown-label">
+                                        Минут
+                                    </div>
+
+                                </div>
+
+
+                                <div class="countdown-cell">
+
+                                    <div id="countSeconds" class="countdown-number">
+                                        00
+                                    </div>
+
+                                    <div class="countdown-label">
+                                        Секунд
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <button
+                                type="button"
+                                data-open-booking
+                                class="luna-button mt-7 w-full">
+
+                                Успеть записаться
+
+                                <svg width="16"
+                                     height="16"
+                                     viewBox="0 0 24 24"
+                                     fill="none"
+                                     stroke="currentColor"
+                                     stroke-width="1.8">
+
+                                    <path d="M5 12h14M12 5l7 7-7 7"></path>
+
+                                </svg>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <p class="mt-4 text-[9px] leading-5 text-[#83776e]">
+                    Условия, размер скидки и круг услуг, участвующих в акции,
+                    необходимо подтвердить перед публикацией сайта.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==========================================
+             INTERACTIVE PRICE LIST
+        =========================================== -->
+
+        <section id="services" class="price-section py-24">
+
+            <div class="container-main">
+
+
+                <div class="reveal text-center">
+
+                    <div class="section-label justify-center">
+                        BEAUTY MENU
+                    </div>
+
+
+                    <h2 class="section-heading">
+
+                        Наши услуги
+                        <span class="italic text-[#a88a6b]">
+                            и цены
+                        </span>
+
+                    </h2>
+
+
+                    <p class="section-text mx-auto max-w-xl">
+
+                        Выбери свое направление, ознакомься с прайсом
+                        и запишись на подходящую процедуру.
+                        Мы уделяем внимание каждой детали.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- CATEGORY TABS -->
+
+                <div class="price-tabs reveal mt-11 justify-center"
+                     role="tablist"
+                     aria-label="Категории услуг">
+
+
+                    <button
+                        type="button"
+                        class="price-tab active"
+                        data-price-tab="manicure"
+                        role="tab"
+                        aria-selected="true">
+
+                        Маникюр
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="price-tab"
+                        data-price-tab="lashes"
+                        role="tab"
+                        aria-selected="false">
+
+                        Ресницы
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="price-tab"
+                        data-price-tab="brows"
+                        role="tab"
+                        aria-selected="false">
+
+                        Брови
+
+                    </button>
+
+
+                </div>
+
+
+
+                <!-- PRICE LIST -->
+
+                <div class="price-list reveal mt-7">
+
+
+                    <div class="flex items-center justify-between gap-4 border-b border-[#392b24]/15 px-6 py-5">
+
+                        <div>
+
+                            <div id="priceCategoryTitle"
+                                 class="font-editorial text-2xl text-[#2c211c]">
+
+                                Маникюр
+
+                            </div>
+
+                            <div id="priceCategorySubtitle"
+                                 class="mt-1 text-[9px] tracking-widest text-[#8d7b6e]">
+
+                                NAIL CARE & NAIL ART
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="text-[9px] font-bold tracking-widest text-[#8d7b6e]">
+                            PRICE LIST
+                        </div>
+
+                    </div>
+
+
+                    <div id="priceItems">
+
+                        <!-- Список услуг формируется через JavaScript -->
+
+                        <div class="price-row">
+
+                            <div>
+                                <div class="price-name">Маникюр с покрытием гель-лак</div>
+                                <div class="price-description">Пример услуги</div>
+                            </div>
+
+                            <div class="price-value">2 300 ₽</div>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+
+                <p class="mt-5 text-center text-[9px] leading-6 text-[#827268]">
+
+                    Цены указаны в рублях. Стоимость и продолжительность
+                    процедур являются демонстрационными и могут быть изменены.
+
+                </p>
+
+
+                <div class="mt-8 text-center">
+
+                    <button
+                        type="button"
+                        data-open-booking
+                        class="luna-button">
+
+                        Записаться на процедуру
+
+                        <svg width="16"
+                             height="16"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8">
+
+                            <path d="M5 12h14M12 5l7 7-7 7"></path>
+
+                        </svg>
+
+                    </button>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==========================================
+             GALLERY
+        =========================================== -->
+
+        <section id="gallery" class="py-24">
+
+            <div class="container-main">
+
+                <div class="reveal flex flex-col justify-between gap-5 md:flex-row md:items-end">
+
+                    <div>
+
+                        <div class="section-label">
+                            LUNA ATMOSPHERE
+                        </div>
+
+
+                        <h2 class="section-heading">
+
+                            Эстетика
+                            <span class="gradient-text italic">
+                                в деталях
+                            </span>
+
+                        </h2>
+
+
+                        <p class="section-text max-w-xl">
+
+                            Красота складывается из мелочей:
+                            оттенков, текстур и внимания к каждой детали.
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="text-[9px] font-bold tracking-widest text-[#97897f]">
+                        NAILS / LASHES / BROWS
+                    </div>
+
+                </div>
+
+
+
+                <div class="mt-11 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+
+
+                    <div class="gallery-item reveal">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=85"
+                            alt="Нюдовый маникюр"
+                            loading="lazy">
+
+                        <div class="gallery-caption">
+
+                            <div class="text-[9px] font-bold tracking-[.2em] text-[#e2c49a]">
+                                NAILS
+                            </div>
+
+                            <div class="mt-2 font-editorial text-2xl text-white">
+                                Чистая эстетика
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="gallery-item reveal">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=85"
+                            alt="Бьюти-образ и макияж"
+                            loading="lazy">
+
+                        <div class="gallery-caption">
+
+                            <div class="text-[9px] font-bold tracking-[.2em] text-[#e2c49a]">
+                                BEAUTY
+                            </div>
+
+                            <div class="mt-2 font-editorial text-2xl text-white">
+                                Твоя индивидуальность
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="gallery-item reveal">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=85"
+                            alt="Элегантный образ"
+                            loading="lazy">
+
+                        <div class="gallery-caption">
+
+                            <div class="text-[9px] font-bold tracking-[.2em] text-[#e2c49a]">
+                                LIFESTYLE
+                            </div>
+
+                            <div class="mt-2 font-editorial text-2xl text-white">
+                                Время для себя
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+
+                <p class="mt-5 text-[9px] leading-5 text-[#81766e]">
+                    Фотографии используются как визуальные референсы.
+                    Перед публикацией рекомендуется заменить их на реальные
+                    фотографии работ и интерьера LUNA Beauty.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==========================================
+             REVIEWS
+        =========================================== -->
+
+        <section id="reviews"
+                 class="border-y border-white/[.07] bg-[#171514] py-24">
+
+            <div class="container-main">
+
+
+                <div class="reveal text-center">
+
+                    <div class="section-label justify-center">
+                        CLIENT LOVE
+                    </div>
+
+
+                    <h2 class="section-heading">
+
+                        Впечатления
+                        <span class="gold-text italic">
+                            о LUNA
+                        </span>
+
+                    </h2>
+
+
+                    <p class="section-text mx-auto max-w-xl">
+
+                        Для нас важно не только качество процедуры,
+                        но и то, с каким настроением ты уходишь из студии.
+
+                    </p>
+
+                </div>
+
+
+
+                <div class="mt-8 border-l-2 border-[#c6a77b] bg-[#c6a77b]/[.07] px-5 py-4 text-[10px] leading-6 text-[#b9aa9e]">
+
+                    Демонстрационные примеры оформления отзывов.
+                    Перед публикацией замените их на реальные отзывы клиенток
+                    с разрешения авторов.
+
+                </div>
+
+
+
+                <div class="mt-6 grid gap-5 md:grid-cols-3">
+
+
+                    <article class="review-card reveal">
+
+                        <div class="review-stars">
+                            ★★★★★
+                        </div>
+
+
+                        <div class="review-quote">
+
+                            «Идеальный маникюр начинается
+                            с идеальных деталей»
+
+                        </div>
+
+
+                        <p class="review-text">
+
+                            Пример отзыва о качестве маникюра,
+                            аккуратности покрытия и внимании к пожеланиям.
+
+                        </p>
+
+
+                        <div class="review-author">
+
+                            <div class="text-xs font-bold text-white">
+                                Анна
+                            </div>
+
+                            <div class="mt-1 text-[9px] text-zinc-500">
+                                Пример отзыва / Маникюр
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <article class="review-card reveal">
+
+                        <div class="review-stars">
+                            ★★★★★
+                        </div>
+
+
+                        <div class="review-quote">
+
+                            «Очень нравится, когда красота —
+                            это еще и атмосфера»
+
+                        </div>
+
+
+                        <p class="review-text">
+
+                            Пример отзыва об атмосфере студии,
+                            комфорте и впечатлениях от посещения.
+
+                        </p>
+
+
+                        <div class="review-author">
+
+                            <div class="text-xs font-bold text-white">
+                                Мария
+                            </div>
+
+                            <div class="mt-1 text-[9px] text-zinc-500">
+                                Пример отзыва / Ресницы
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <article class="review-card reveal">
+
+                        <div class="review-stars">
+                            ★★★★★
+                        </div>
+
+
+                        <div class="review-quote">
+
+                            «Маленький ритуал, который
+                            делает день лучше»
+
+                        </div>
+
+
+                        <p class="review-text">
+
+                            Пример отзыва об уходе за бровями,
+                            подборе формы и индивидуальном подходе.
+
+                        </p>
+
+
+                        <div class="review-author">
+
+                            <div class="text-xs font-bold text-white">
+                                Екатерина
+                            </div>
+
+                            <div class="mt-1 text-[9px] text-zinc-500">
+                                Пример отзыва / Брови
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==========================================
+             CONTACTS
+        =========================================== -->
+
+        <section id="contacts" class="contact-section py-24">
+
+            <div class="container-main">
+
+
+                <div class="reveal mx-auto max-w-3xl text-center">
+
+
+                    <div class="section-label justify-center">
+                        COME VISIT US
+                    </div>
+
+
+                    <h2 class="mt-7 font-editorial text-5xl leading-tight text-white sm:text-6xl">
+
+                        Твое время.
+                        <span class="gradient-text italic">
+                            Твоя LUNA.
+
+                        </span>
+
+                    </h2>
+
+
+                    <p class="mx-auto mt-7 max-w-xl text-xs leading-8 text-[#b8aaa0] sm:text-sm">
+
+                        Выбери процедуру и оставь заявку.
+                        Мы обсудим удобное время и поможем определиться
+                        с услугой, которая подойдет именно тебе.
+
+                    </p>
+
+
+                    <button
+                        type="button"
+                        data-open-booking
+                        class="luna-button mt-9">
+
+                        Записаться в LUNA Beauty
+
+                        <svg width="17"
+                             height="17"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8">
+
+                            <path d="M5 12h14M12 5l7 7-7 7"></path>
+
+                        </svg>
+
+                    </button>
+
+
+                </div>
+
+
+
+                <div class="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+
+
+                    <div class="contact-card reveal">
+
+                        <div class="contact-icon">
+
+                            <svg width="19"
+                                 height="19"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.6">
+
+                                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path>
+                                <circle cx="12" cy="10" r="2.5"></circle>
+
+                            </svg>
+
+                        </div>
+
+
+                        <div class="mt-6 text-[9px] font-bold tracking-[.18em] text-[#c6a77b]">
+                            НАШ ГОРОД
+                        </div>
+
+
+                        <div class="mt-3 font-editorial text-2xl text-white">
+                            Краснодар
+                        </div>
+
+
+                        <p class="mt-2 text-[10px] leading-6 text-[#a99d94]">
+                            Студия LUNA Beauty.
+                            Адрес уточняется при записи.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="contact-card reveal">
+
+                        <div class="contact-icon">
+
+                            <svg width="19"
+                                 height="19"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.6">
+
+                                <circle cx="12" cy="12" r="9"></circle>
+                                <path d="M12 7v5l3 2"></path>
+
+                            </svg>
+
+                        </div>
+
+
+                        <div class="mt-6 text-[9px] font-bold tracking-[.18em] text-[#c6a77b]">
+                            ЗАПИСЬ
+                        </div>
+
+
+                        <div class="mt-3 font-editorial text-2xl text-white">
+                            По предварительной записи
+                        </div>
+
+
+                        <p class="mt-2 text-[10px] leading-6 text-[#a99d94]">
+                            Выбери услугу, и мы обсудим
+                            удобное для тебя время.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="contact-card reveal">
+
+                        <div class="contact-icon">
+
+                            <svg width="19"
+                                 height="19"
+                                 viewBox="0 0 24 24"
+                                 fill="currentColor">
+
+                                <path d="M21.8 4.2 18.7 19c-.23 1.04-.84 1.3-1.7.81l-4.7-3.46-2.27 2.18c-.25.25-.46.46-.94.46l.34-4.78 8.7-7.86c.38-.34-.08-.53-.59-.19L6.8 13.02l-4.6-1.44c-1-.31-1.02-1 .21-1.49L20.4 3.16c.84-.3 1.57.2 1.4 1.04Z"/>
+
+                            </svg>
+
+                        </div>
+
+
+                        <div class="mt-6 text-[9px] font-bold tracking-[.18em] text-[#c6a77b]">
+                            TELEGRAM
+                        </div>
+
+
+                        <div class="mt-3 font-editorial text-2xl text-white">
+                            @o10v0
+                        </div>
+
+
+                        <a href="https://t.me/o10v0"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="mt-3 inline-flex items-center gap-2 text-[10px] font-bold text-[#d9c5b5] transition hover:text-white">
+
+                            Написать нам ↗
+
+                        </a>
+
+                    </div>
+
+
+                </div>
+
+
+                <div class="mt-10 text-center text-[9px] tracking-[.18em] text-[#776e67]">
+
+                    LUNA BEAUTY / KRASNODAR / YOUR BEAUTY SPACE
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
+
+    <footer class="border-t border-white/10 bg-[#111010] py-9">
+
+        <div class="container-main">
+
+            <div class="flex flex-col items-center justify-between gap-6 sm:flex-row">
+
+
+                <a href="#home" class="brand-logo">
+
+                    <div class="brand-monogram !h-[38px] !w-[38px] !text-lg">
+                        L
+                    </div>
+
+                    <div>
+
+                        <div class="brand-name !text-base">
+                            LUNA
+                            <span class="text-[#c6a77b]">BEAUTY</span>
+                        </div>
+
+                        <div class="brand-subtitle">
+                            STUDIO OF AESTHETICS
+                        </div>
+
+                    </div>
+
+                </a>
+
+
+
+                <div class="flex flex-wrap justify-center gap-6">
+
+                    <a href="#about" class="footer-link">
+                        О студии
+                    </a>
+
+                    <a href="#services" class="footer-link">
+                        Прайс
+                    </a>
+
+                    <a href="#gallery" class="footer-link">
+                        Галерея
+                    </a>
+
+                    <a href="#reviews" class="footer-link">
+                        Отзывы
+                    </a>
+
+                    <a href="#contacts" class="footer-link">
+                        Контакты
+                    </a>
+
+                </div>
+
+
+
+                <a href="https://t.me/o10v0"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="footer-link">
+
+                    Telegram ↗
+
+                </a>
+
+
+            </div>
+
+
+            <div class="mt-8 border-t border-white/[.07] pt-6 text-center text-[9px] leading-6 text-zinc-600">
+
+                © <span id="currentYear"></span> LUNA Beauty.
+                Студия маникюра и эстетики в Краснодаре.
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- ==========================================
+         BOOKING MODAL
+    =========================================== -->
+
+    <div
+        id="bookingModal"
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-hidden="true"
+        aria-labelledby="modalTitle">
+
+
+        <div class="modal-content">
+
+
+            <button
+                id="closeModal"
+                type="button"
+                class="modal-close"
+                aria-label="Закрыть окно">
+
+                ×
+
+            </button>
+
+
+
+            <div class="section-label">
+                LUNA BEAUTY / BOOKING
+            </div>
+
+
+
+            <h2 id="modalTitle" class="mt-6 font-editorial text-3xl text-white">
+                Время для себя
+            </h2>
+
+
+
+            <p class="mt-3 text-[11px] leading-7 text-[#afa39a]">
+
+                Заполни форму, и мы подготовим сообщение
+                для записи в LUNA Beauty.
+
+            </p>
+
+
+
+            <form id="bookingForm" class="mt-8">
+
+
+                <!-- NAME -->
+
+                <div>
+
+                    <label for="clientName" class="modal-label">
+                        Твое имя
+                    </label>
+
+                    <input
+                        id="clientName"
+                        name="name"
+                        class="modal-input"
+                        type="text"
+                        placeholder="Как к тебе обращаться?"
+                        autocomplete="name"
+                        minlength="2"
+                        maxlength="70"
+                        required>
+
+                </div>
+
+
+
+                <!-- PHONE -->
+
+                <div class="mt-5">
+
+                    <label for="clientPhone" class="modal-label">
+                        Номер телефона
+                    </label>
+
+                    <input
+                        id="clientPhone"
+                        name="phone"
+                        class="modal-input"
+                        type="tel"
+                        placeholder="+7 (999) 123-45-67"
+                        autocomplete="tel"
+                        minlength="6"
+                        maxlength="30"
+                        required>
+
+                </div>
+
+
+
+                <!-- SERVICE -->
+
+                <div class="mt-5">
+
+                    <label for="bookingService" class="modal-label">
+                        Выбери услугу
+                    </label>
+
+                    <select
+                        id="bookingService"
+                        name="service"
+                        class="modal-input"
+                        required>
+
+                        <option value="">
+                            Выбери направление
+                        </option>
+
+                        <optgroup label="Маникюр">
+
+                            <option value="Маникюр без покрытия">
+                                Маникюр без покрытия
+                            </option>
+
+                            <option value="Маникюр с покрытием гель-лак">
+                                Маникюр с покрытием гель-лак
+                            </option>
+
+                            <option value="Укрепление ногтей">
+                                Укрепление ногтей
+                            </option>
+
+                            <option value="Дизайн ногтей">
+                                Дизайн ногтей
+                            </option>
+
+                        </optgroup>
+
+
+                        <optgroup label="Ресницы">
+
+                            <option value="Классическое наращивание ресниц">
+                                Классическое наращивание
+                            </option>
+
+                            <option value="Наращивание ресниц 1.5D">
+                                Наращивание 1.5D
+                            </option>
+
+                            <option value="Наращивание ресниц 2D">
+                                Наращивание 2D
+                            </option>
+
+                            <option value="Ламинирование ресниц">
+                                Ламинирование ресниц
+                            </option>
+
+                        </optgroup>
+
+
+                        <optgroup label="Брови">
+
+                            <option value="Коррекция бровей">
+                                Коррекция бровей
+                            </option>
+
+                            <option value="Окрашивание бровей">
+                                Окрашивание бровей
+                            </option>
+
+                            <option value="Долговременная укладка бровей">
+                                Долговременная укладка
+                            </option>
+
+                            <option value="Комплекс для бровей">
+                                Комплекс для бровей
+                            </option>
+
+                        </optgroup>
+
+                    </select>
+
+                </div>
+
+
+
+                <!-- DATE -->
+
+                <div class="mt-5">
+
+                    <label for="bookingDate" class="modal-label">
+                        Желаемая дата
+                    </label>
+
+                    <input
+                        id="bookingDate"
+                        name="date"
+                        class="modal-input"
+                        type="date">
+
+                </div>
+
+
+
+                <!-- COMMENT -->
+
+                <div class="mt-5">
+
+                    <label for="bookingComment" class="modal-label">
+                        Комментарий
+                    </label>
+
+                    <textarea
+                        id="bookingComment"
+                        name="comment"
+                        class="modal-input min-h-[85px] resize-y"
+                        placeholder="Пожелания, удобное время или дополнительные вопросы..."
+                        maxlength="600"></textarea>
+
+                </div>
+
+
+
+                <!-- CONSENT -->
+
+                <label class="mt-6 flex items-start gap-3 text-[9px] leading-6 text-[#a99e95]">
+
+                    <input
+                        id="personalDataConsent"
+                        type="checkbox"
+                        required
+                        class="mt-1 flex-shrink-0 accent-[#c6a77b]">
+
+                    <span>
+
+                        Я согласна на обработку указанных мной персональных
+                        данных для рассмотрения заявки и связи со мной.
+
+                    </span>
+
+                </label>
+
+
+
+                <!-- SUBMIT -->
+
+                <button type="submit" class="luna-button mt-7 w-full">
+
+                    Продолжить в Telegram
+
+                    <svg width="17"
+                         height="17"
+                         viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.8">
+
+                        <path d="M5 12h14M12 5l7 7-7 7"></path>
+
+                    </svg>
+
+                </button>
+
+
+
+                <!-- STATUS -->
+
+                <div id="modalStatus" class="modal-status">
+
+                    Сообщение подготовлено. Telegram откроется
+                    с заполненным текстом заявки. Для завершения записи
+                    нажми кнопку отправки в Telegram.
+
+                    <a
+                        id="telegramFallback"
+                        href="https://t.me/o10v0"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="mt-3 block font-bold text-[#e4c69d] underline">
+
+                        Открыть Telegram @o10v0
+
+                    </a>
+
+                </div>
+
+
+
+                <p class="mt-5 text-center text-[9px] leading-5 text-[#80766e]">
+
+                    Форма подготавливает сообщение и открывает Telegram.
+                    Автоматическое сохранение заявок на сервере не выполняется.
+
+                </p>
+
+
+            </form>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ==========================================
+         JAVASCRIPT
+    =========================================== -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+
+            // ======================================
+            // ОСНОВНЫЕ НАСТРОЙКИ
+            // ======================================
+
+            const TELEGRAM_USERNAME = "o10v0";
+
+            const TELEGRAM_URL =
+                "https://t.me/" + TELEGRAM_USERNAME;
+
+
+
+            // ======================================
+            // ТЕКУЩИЙ ГОД
+            // ======================================
+
+            const currentYear = document.getElementById("currentYear");
+
+            if (currentYear) {
+
+                currentYear.textContent =
+                    new Date().getFullYear();
+
+            }
+
+
+
+            // ======================================
+            // МОБИЛЬНОЕ МЕНЮ
+            // ======================================
+
+            const mobileMenuButton =
+                document.getElementById("mobileMenuButton");
+
+            const mobileNavigation =
+                document.getElementById("mobileNavigation");
+
+            const menuIcon =
+                document.getElementById("menuIcon");
+
+            const closeMenuIcon =
+                document.getElementById("closeMenuIcon");
+
+
+
+            function setMobileMenuState(isOpen) {
+
+                if (
+                    !mobileMenuButton ||
+                    !mobileNavigation ||
+                    !menuIcon ||
+                    !closeMenuIcon
+                ) {
+
+                    return;
+
+                }
+
+
+                mobileNavigation.classList.toggle(
+                    "active",
+                    isOpen
+                );
+
+
+                menuIcon.classList.toggle(
+                    "hidden",
+                    isOpen
+                );
+
+
+                closeMenuIcon.classList.toggle(
+                    "hidden",
+                    !isOpen
+                );
+
+
+                mobileMenuButton.setAttribute(
+                    "aria-expanded",
+                    String(isOpen)
+                );
+
+
+                mobileMenuButton.setAttribute(
+                    "aria-label",
+                    isOpen ? "Закрыть меню" : "Открыть меню"
+                );
+
+            }
+
+
+
+            if (mobileMenuButton) {
+
+                mobileMenuButton.addEventListener(
+                    "click",
+                    function () {
+
+                        const isOpen =
+                            mobileMenuButton.getAttribute("aria-expanded") === "true";
+
+                        setMobileMenuState(!isOpen);
+
+                    }
+                );
+
+            }
+
+
+
+            if (mobileNavigation) {
+
+                mobileNavigation.querySelectorAll("a").forEach(
+                    function (link) {
+
+                        link.addEventListener("click", function () {
+
+                            setMobileMenuState(false);
+
+                        });
+
+                    }
+                );
+
+
+                mobileNavigation.querySelectorAll("[data-open-booking]").forEach(
+                    function (button) {
+
+                        button.addEventListener("click", function () {
+
+                            setMobileMenuState(false);
+
+                        });
+
+                    }
+                );
+
+            }
+
+
+
+            window.addEventListener("resize", function () {
+
+                if (window.innerWidth >= 1280) {
+
+                    setMobileMenuState(false);
+
+                }
+
+            });
+
+
+
+            // ======================================
+            // БАЗА УСЛУГ И ЦЕН
+            // ======================================
+
+            const services = {
+
+
+                // МАНИКЮР
+
+                manicure: {
+
+                    title: "Маникюр",
+
+                    subtitle: "NAIL CARE & NAIL ART",
+
+                    items: [
+
+                        {
+
+                            name: "Маникюр без покрытия",
+
+                            description:
+                                "Обработка кутикулы, придание формы и уход за ногтями.",
+
+                            duration: "60 минут",
+
+                            price: 1400
+
+                        },
+
+                        {
+
+                            name: "Маникюр с покрытием гель-лак",
+
+                            description:
+                                "Маникюр, подготовка ногтевой пластины и стойкое покрытие.",
+
+                            duration: "120 минут",
+
+                            price: 2300
+
+                        },
+
+                        {
+
+                            name: "Маникюр + укрепление",
+
+                            description:
+                                "Комплексная обработка, укрепление и покрытие.",
+
+                            duration: "150 минут",
+
+                            price: 2700
+
+                        },
+
+                        {
+
+                            name: "Снятие чужого покрытия",
+
+                            description:
+                                "Аккуратное снятие ранее выполненного покрытия.",
+
+                            duration: "20 минут",
+
+                            price: 400
+
+                        },
+
+                        {
+
+                            name: "Дизайн ногтей",
+
+                            description:
+                                "Дополнительное оформление и индивидуальные акценты.",
+
+                            duration: "От 15 минут",
+
+                            price: 200
+
+                        },
+
+                        {
+
+                            name: "Ремонт одного ногтя",
+
+                            description:
+                                "Восстановление формы и целостности ногтевой пластины.",
+
+                            duration: "15 минут",
+
+                            price: 250
+
+                        }
+
+                    ]
+
+                },
+
+
+
+                // РЕСНИЦЫ
+
+                lashes: {
+
+                    title: "Ресницы",
+
+                    subtitle: "LASHES & EYE BEAUTY",
+
+                    items: [
+
+                        {
+
+                            name: "Классическое наращивание",
+
+                            description:
+                                "Естественный объем и аккуратное выделение взгляда.",
+
+                            duration: "120 минут",
+
+                            price: 2500
+
+                        },
+
+                        {
+
+                            name: "Наращивание 1.5D",
+
+                            description:
+                                "Более выразительный эффект с мягким дополнительным объемом.",
+
+                            duration: "135 минут",
+
+                            price: 2800
+
+                        },
+
+                        {
+
+                            name: "Наращивание 2D",
+
+                            description:
+                                "Выразительный объем для эффектного образа.",
+
+                            duration: "150 минут",
+
+                            price: 3200
+
+                        },
+
+                        {
+
+                            name: "Наращивание 3D",
+
+                            description:
+                                "Более насыщенный объем и акцент на глаза.",
+
+                            duration: "165 минут",
+
+                            price: 3700
+
+                        },
+
+                        {
+
+                            name: "Ламинирование ресниц",
+
+                            description:
+                                "Подчеркивание естественного изгиба и формы ресниц.",
+
+                            duration: "75 минут",
+
+                            price: 2200
+
+                        },
+
+                        {
+
+                            name: "Снятие наращенных ресниц",
+
+                            description:
+                                "Бережное снятие искусственных ресниц.",
+
+                            duration: "20 минут",
+
+                            price: 400
+
+                        }
+
+                    ]
+
+                },
+
+
+
+                // БРОВИ
+
+                brows: {
+
+                    title: "Брови",
+
+                    subtitle: "BROWS & FACE AESTHETICS",
+
+                    items: [
+
+                        {
+
+                            name: "Коррекция бровей",
+
+                            description:
+                                "Подбор формы и аккуратная коррекция.",
+
+                            duration: "30 минут",
+
+                            price: 700
+
+                        },
+
+                        {
+
+                            name: "Окрашивание бровей",
+
+                            description:
+                                "Оформление оттенка с учетом особенностей внешности.",
+
+                            duration: "30 минут",
+
+                            price: 800
+
+                        },
+
+                        {
+
+                            name: "Коррекция + окрашивание",
+
+                            description:
+                                "Комплексная процедура для аккуратной формы и цвета.",
+
+                            duration: "50 минут",
+
+                            price: 1300
+
+                        },
+
+                        {
+
+                            name: "Долговременная укладка",
+
+                            description:
+                                "Укладка и направление волосков для выразительной формы.",
+
+                            duration: "60 минут",
+
+                            price: 1800
+
+                        },
+
+                        {
+
+                            name: "Ламинирование бровей",
+
+                            description:
+                                "Комплексная процедура для создания желаемого направления волосков.",
+
+                            duration: "75 минут",
+
+                            price: 2200
+
+                        },
+
+                        {
+
+                            name: "Комплекс для бровей",
+
+                            description:
+                                "Коррекция, окрашивание и оформление формы.",
+
+                            duration: "60 минут",
+
+                            price: 1500
+
+                        }
+
+                    ]
+
+                }
+
+            };
+
+
+
+            // ======================================
+            // ВЫВОД ЦЕН
+            // ======================================
+
+            const priceItems =
+                document.getElementById("priceItems");
+
+            const priceCategoryTitle =
+                document.getElementById("priceCategoryTitle");
+
+            const priceCategorySubtitle =
+                document.getElementById("priceCategorySubtitle");
+
+            const priceTabs =
+                document.querySelectorAll("[data-price-tab]");
+
+
+
+            let currentCategory = "manicure";
+
+
+
+            function formatPrice(price) {
+
+                return price.toLocaleString("ru-RU") + " ₽";
+
+            }
+
+
+
+            function renderPrices(category) {
+
+                if (!services[category] || !priceItems) {
+
+                    return;
+
+                }
+
+
+                currentCategory = category;
+
+
+                const categoryData = services[category];
+
+
+                if (priceCategoryTitle) {
+
+                    priceCategoryTitle.textContent =
+                        categoryData.title;
+
+                }
+
+
+                if (priceCategorySubtitle) {
+
+                    priceCategorySubtitle.textContent =
+                        categoryData.subtitle;
+
+                }
+
+
+                priceItems.innerHTML = "";
+
+
+                categoryData.items.forEach(function (item) {
+
+
+                    const row = document.createElement("div");
+
+                    row.className = "price-row";
+
+
+                    const information = document.createElement("div");
+
+
+                    const name = document.createElement("div");
+
+                    name.className = "price-name";
+
+                    name.textContent = item.name;
+
+
+                    const description = document.createElement("div");
+
+                    description.className = "price-description";
+
+                    description.textContent = item.description;
+
+
+                    const duration = document.createElement("div");
+
+                    duration.className = "price-duration";
+
+                    duration.textContent =
+                        "Продолжительность: " + item.duration;
+
+
+                    information.appendChild(name);
+
+                    information.appendChild(description);
+
+                    information.appendChild(duration);
+
+
+
+                    const details = document.createElement("div");
+
+                    details.className = "flex flex-col items-end";
+
+
+
+                    const price = document.createElement("div");
+
+                    price.className = "price-value";
+
+                    price.textContent = formatPrice(item.price);
+
+
+
+                    const bookButton = document.createElement("button");
+
+                    bookButton.type = "button";
+
+                    bookButton.className = "price-book";
+
+                    bookButton.textContent = "Записаться →";
+
+                    bookButton.dataset.bookService = item.name;
+
+
+
+                    details.appendChild(price);
+
+                    details.appendChild(bookButton);
+
+
+                    row.appendChild(information);
+
+                    row.appendChild(details);
+
+
+                    priceItems.appendChild(row);
+
+
+                });
+
+
+
+                // Обновление активной вкладки
+
+                priceTabs.forEach(function (tab) {
+
+                    const isActive =
+                        tab.dataset.priceTab === category;
+
+
+                    tab.classList.toggle(
+                        "active",
+                        isActive
+                    );
+
+
+                    tab.setAttribute(
+                        "aria-selected",
+                        String(isActive)
+                    );
+
+                });
+
+            }
+
+
+
+            // Переключение категорий
+
+            priceTabs.forEach(function (tab) {
+
+                tab.addEventListener("click", function () {
+
+                    renderPrices(tab.dataset.priceTab);
+
+                });
+
+            });
+
+
+
+            // Первоначальная загрузка прайса
+
+            renderPrices("manicure");
+
+
+
+            // ======================================
+            // НОВОГОДНИЙ ТАЙМЕР
+            // ======================================
+
+            const deadline =
+                new Date(2026, 11, 31, 23, 59, 59).getTime();
+
+
+
+            const countDays =
+                document.getElementById("countDays");
+
+            const countHours =
+                document.getElementById("countHours");
+
+            const countMinutes =
+                document.getElementById("countMinutes");
+
+            const countSeconds =
+                document.getElementById("countSeconds");
+
+            const countdown =
+                document.getElementById("countdown");
+
+
+
+            function updateCountdown() {
+
+                if (!countdown) {
+
+                    return;
+
+                }
+
+
+                const now = Date.now();
+
+                const difference = deadline - now;
+
+
+                if (difference <= 0) {
+
+                    countdown.innerHTML =
+                        '<div class="text-sm font-bold text-[#e3c69d]">АКЦИЯ ЗАВЕРШЕНА</div>';
+
+                    return;
+
+                }
+
+
+                const days =
+                    Math.floor(difference / (1000 * 60 * 60 * 24));
+
+                const hours =
+                    Math.floor(
+                        (difference % (1000 * 60 * 60 * 24)) /
+                        (1000 * 60 * 60)
+                    );
+
+                const minutes =
+                    Math.floor(
+                        (difference % (1000 * 60 * 60)) /
+                        (1000 * 60)
+                    );
+
+                const seconds =
+                    Math.floor(
+                        (difference % (1000 * 60)) /
+                        1000
+                    );
+
+
+                if (countDays) {
+                    countDays.textContent =
+                        String(days).padStart(2, "0");
+                }
+
+
+                if (countHours) {
+                    countHours.textContent =
+                        String(hours).padStart(2, "0");
+                }
+
+
+                if (countMinutes) {
+                    countMinutes.textContent =
+                        String(minutes).padStart(2, "0");
+                }
+
+
+                if (countSeconds) {
+                    countSeconds.textContent =
+                        String(seconds).padStart(2, "0");
+                }
+
+            }
+
+
+
+            updateCountdown();
+
+            const countdownInterval =
+                window.setInterval(updateCountdown, 1000);
+
+
+
+            // ======================================
+            // ВСПЛЫВАЮЩЕЕ ОКНО ЗАПИСИ
+            // ======================================
+
+            const bookingModal =
+                document.getElementById("bookingModal");
+
+            const closeModalButton =
+                document.getElementById("closeModal");
+
+            const bookingForm =
+                document.getElementById("bookingForm");
+
+            const modalStatus =
+                document.getElementById("modalStatus");
+
+            const telegramFallback =
+                document.getElementById("telegramFallback");
+
+            const bookingService =
+                document.getElementById("bookingService");
+
+            const bookingDate =
+                document.getElementById("bookingDate");
+
+
+            let lastFocusedElement = null;
+
+
+
+            // Ограничиваем выбор даты сегодняшним числом.
+
+            if (bookingDate) {
+
+                const today = new Date();
+
+                const year = today.getFullYear();
+
+                const month = String(
+                    today.getMonth() + 1
+                ).padStart(2, "0");
+
+                const day = String(
+                    today.getDate()
+                ).padStart(2, "0");
+
+
+                bookingDate.min =
+                    year + "-" + month + "-" + day;
+
+            }
+
+
+
+            function openBookingModal(serviceName) {
+
+                if (!bookingModal) {
+
+                    return;
+
+                }
+
+
+                lastFocusedElement =
+                    document.activeElement;
+
+
+                bookingModal.classList.add("active");
+
+                bookingModal.setAttribute(
+                    "aria-hidden",
+                    "false"
+                );
+
+
+                document.body.classList.add("modal-open");
+
+
+                if (modalStatus) {
+
+                    modalStatus.classList.remove("visible");
+
+                }
+
+
+                if (serviceName && bookingService) {
+
+                    const options =
+                        Array.from(bookingService.options);
+
+
+                    const matchingOption = options.find(
+                        function (option) {
+
+                            return option.value === serviceName;
+
+                        }
+                    );
+
+
+                    if (matchingOption) {
+
+                        bookingService.value =
+                            matchingOption.value;
+
+                    } else {
+
+                        bookingService.value = "";
+
+                        const comment =
+                            document.getElementById("bookingComment");
+
+                        if (comment) {
+
+                            comment.value =
+                                "Интересует услуга: " + serviceName;
+
+                        }
+
+                    }
+
+                }
+
+
+                window.setTimeout(function () {
+
+                    const firstInput =
+                        document.getElementById("clientName");
+
+                    if (firstInput) {
+
+                        firstInput.focus();
+
+                    }
+
+                }, 150);
+
+            }
+
+
+
+            function closeBookingModal() {
+
+                if (!bookingModal) {
+
+                    return;
+
+                }
+
+
+                bookingModal.classList.remove("active");
+
+                bookingModal.setAttribute(
+                    "aria-hidden",
+                    "true"
+                );
+
+
+                document.body.classList.remove("modal-open");
+
+
+                if (
+                    lastFocusedElement &&
+                    typeof lastFocusedElement.focus === "function"
+                ) {
+
+                    lastFocusedElement.focus();
+
+                }
+
+            }
+
+
+
+            // Кнопки открытия окна
+
+            document.querySelectorAll("[data-open-booking]").forEach(
+                function (button) {
+
+                    button.addEventListener("click", function () {
+
+                        openBookingModal("");
+
+                    });
+
+                }
+            );
+
+
+
+            // Запись непосредственно из прайса
+
+            if (priceItems) {
+
+                priceItems.addEventListener("click", function (event) {
+
+                    const bookButton =
+                        event.target.closest("[data-book-service]");
+
+
+                    if (!bookButton) {
+
+                        return;
+
+                    }
+
+
+                    const serviceName =
+                        bookButton.dataset.bookService;
+
+
+                    openBookingModal(serviceName);
+
+                });
+
+            }
+
+
+
+            // Закрытие окна
+
+            if (closeModalButton) {
+
+                closeModalButton.addEventListener(
+                    "click",
+                    closeBookingModal
+                );
+
+            }
+
+
+
+            if (bookingModal) {
+
+                bookingModal.addEventListener("click", function (event) {
+
+                    if (event.target === bookingModal) {
+
+                        closeBookingModal();
+
+                    }
+
+                });
+
+            }
+
+
+
+            document.addEventListener("keydown", function (event) {
+
+                if (
+                    event.key === "Escape" &&
+                    bookingModal &&
+                    bookingModal.classList.contains("active")
+                ) {
+
+                    closeBookingModal();
+
+                }
+
+            });
+
+
+
+            // ======================================
+            // ОБРАБОТКА ФОРМЫ ЗАПИСИ
+            // ======================================
+
+            if (bookingForm) {
+
+                bookingForm.addEventListener("submit", function (event) {
+
+                    event.preventDefault();
+
+
+                    if (!bookingForm.reportValidity()) {
+
+                        return;
+
+                    }
+
+
+                    const clientName =
+                        document.getElementById("clientName").value.trim();
+
+
+                    const clientPhone =
+                        document.getElementById("clientPhone").value.trim();
+
+
+                    const selectedService =
+                        bookingService.value;
+
+
+                    const selectedDate =
+                        bookingDate.value;
+
+
+                    const comment =
+                        document.getElementById("bookingComment").value.trim();
+
+
+
+                    if (!clientName || !clientPhone || !selectedService) {
+
+                        return;
+
+                    }
+
+
+
+                    // Форматируем дату для сообщения
+
+                    let formattedDate = "Не указана";
+
+
+                    if (selectedDate) {
+
+                        const dateParts =
+                            selectedDate.split("-");
+
+
+                        formattedDate =
+                            dateParts[2] + "." +
+                            dateParts[1] + "." +
+                            dateParts[0];
+
+                    }
+
+
+
+                    const messageParts = [
+
+                        "Здравствуйте! Хочу записаться в LUNA Beauty.",
+
+                        "",
+
+                        "Имя: " + clientName,
+
+                        "Телефон: " + clientPhone,
+
+                        "Город: Краснодар",
+
+                        "Услуга: " + selectedService,
+
+                        "Желаемая дата: " + formattedDate
+
+                    ];
+
+
+
+                    if (comment) {
+
+                        messageParts.push("");
+
+                        messageParts.push("Комментарий:");
+
+                        messageParts.push(comment);
+
+                    }
+
+
+
+                    // Информация об акции
+
+                    const currentTime = Date.now();
+
+
+                    if (currentTime <= deadline) {
+
+                        messageParts.push("");
+
+                        messageParts.push(
+                            "Интересует новогодняя акция −15% на первый визит."
+                        );
+
+                    }
+
+
+
+                    messageParts.push("");
+
+                    messageParts.push(
+                        "Пожалуйста, свяжитесь со мной для подтверждения записи."
+                    );
+
+
+
+                    const preparedMessage =
+                        messageParts.join("\n");
+
+
+
+                    const telegramUrl =
+                        TELEGRAM_URL +
+                        "?text=" +
+                        encodeURIComponent(preparedMessage);
+
+
+
+                    if (telegramFallback) {
+
+                        telegramFallback.href =
+                            telegramUrl;
+
+                    }
+
+
+
+                    if (modalStatus) {
+
+                        modalStatus.classList.add("visible");
+
+                    }
+
+
+
+                    // Открываем Telegram с подготовленным текстом.
+                    // Пользователь самостоятельно подтверждает отправку.
+
+                    const telegramWindow =
+                        window.open(
+                            telegramUrl,
+                            "_blank"
+                        );
+
+
+                    if (telegramWindow) {
+
+                        telegramWindow.opener = null;
+
+                    }
+
+                });
+
+            }
+
+
+
+            // ======================================
+            // АНИМАЦИЯ ПОЯВЛЕНИЯ БЛОКОВ
+            // ======================================
+
+            const revealElements =
+                document.querySelectorAll(".reveal");
+
+
+            if ("IntersectionObserver" in window) {
+
+
+                const revealObserver =
+                    new IntersectionObserver(
+
+                        function (entries, observer) {
+
+                            entries.forEach(function (entry) {
+
+                                if (entry.isIntersecting) {
+
+                                    entry.target.classList.add("visible");
+
+                                    observer.unobserve(entry.target);
+
+                                }
+
+                            });
+
+                        },
+
+                        {
+
+                            threshold: 0.12,
+
+                            rootMargin: "0px 0px -30px 0px"
+
+                        }
+
+                    );
+
+
+
+                revealElements.forEach(function (element) {
+
+                    revealObserver.observe(element);
+
+                });
+
+
+            } else {
+
+
+                revealElements.forEach(function (element) {
+
+                    element.classList.add("visible");
+
+                });
+
+            }
+
+
+
+            // ======================================
+            // ЗАВЕРШЕНИЕ ИНИЦИАЛИЗАЦИИ
+            // ======================================
+
+            window.addEventListener("pagehide", function () {
+
+                window.clearInterval(countdownInterval);
+
+            });
+
+
+        });
+
+    </script>
+
+</body>
+</html>
